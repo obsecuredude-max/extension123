@@ -1,1 +1,1 @@
-# extension123
+Go to manage extensions, turn on developer mode and add the extension from the extracted folder (the folder that contains the main files, there might be a folder in a folder, go for the deepest nested one that has the config.json and other files
